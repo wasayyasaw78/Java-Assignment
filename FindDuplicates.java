@@ -12,12 +12,7 @@ public class FindDuplicates {
         HashSet<Integer> seen = new HashSet<>();
         LinkedHashSet<Integer> duplicates = new LinkedHashSet<>();
         
-        // Identify duplicates
-        for (Integer num : list) {
-            if (!seen.add(num)) {
-                duplicates.add(num);
-            }
-        }
+    
         
         // Print the result
         System.out.println("Duplicates: " + duplicates);
